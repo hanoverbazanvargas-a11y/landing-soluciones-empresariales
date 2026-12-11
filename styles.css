@@ -1,0 +1,232 @@
+
+/* CONFIGURACION GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #263746;
+    background-color: #ffffff;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 5%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.10);
+    flex-wrap: nowrap;
+}
+
+.logo img {
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.menu a {
+    text-decoration: none;
+    color: #075078;
+    font-weight: bold;
+}
+
+.menu a:hover {
+    color: #ed343b;
+}
+
+/* JUMBOTRON */
+.hero {
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    padding: 70px 10%;
+    background: linear-gradient(120deg, #075078, #079bd0);
+    color: white;
+}
+
+.hero-content {
+    max-width: 720px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: #ed343b;
+    color: white;
+    padding: 13px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn-primary:hover {
+    background-color: #c9232b;
+}
+
+/* SERVICIOS */
+.servicios {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+.servicios h2,
+.nosotros h2,
+.registro h2 {
+    color: #075078;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.section-description {
+    margin-bottom: 35px;
+}
+
+.servicios-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.service-card {
+    padding: 30px 25px;
+    background-color: #f2f8fb;
+    border-radius: 10px;
+    border-bottom: 4px solid #079bd0;
+    text-align: left;
+}
+
+.service-card h3 {
+    color: #075078;
+    margin-bottom: 12px;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    transition: 0.3s;
+}
+
+/* NOSOTROS */
+.nosotros {
+    padding: 60px 10%;
+    background-color: #eaf5fa;
+    text-align: center;
+}
+
+.nosotros p {
+    max-width: 850px;
+    margin: auto;
+}
+
+/* REGISTRO Y CONTACTO */
+.registro {
+    padding: 60px 10%;
+    text-align: center;
+}
+
+.registro form {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin: 25px auto;
+    max-width: 650px;
+}
+
+.registro input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+}
+
+.registro button {
+    background-color: #075078;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.registro button:hover {
+    background-color: #079bd0;
+}
+
+.contact-number {
+    margin: 8px 0;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #063c59;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+.footer a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #8bdcff;
+    text-decoration: none;
+}
+
+/* DISEÑO RESPONSIVE */
+@media (max-width: 768px) {
+
+    .header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 50px 7%;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .servicios-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .registro form {
+        flex-direction: column;
+    }
+
+    .registro button {
+        width: 100%;
+    }
+}
